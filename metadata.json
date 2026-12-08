@@ -1,0 +1,6 @@
+{
+  "name": "One Second Late",
+  "description": "A neon 2D arcade endless runner where touching the screen rewinds time by one second to dodge obstacles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
